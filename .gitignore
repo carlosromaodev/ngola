@@ -1,0 +1,29 @@
+# Dependências
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de build
+.vercel/
+.vercelignore
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos de backup
+*.bak
+*.backup
+*~
+
+# Logs
+*.log
+
+# Arquivos grandes de download (não versionar)
+*.apk
+*.zip
+download/**/*.apk
+download/**/*.zip
+

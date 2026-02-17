@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGOLA - Linguagem de Programação</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-ngola">NGOLA</span>
+                <span class="logo-tagline">funcional em C++</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#sintaxe">Sintaxe</a></li>
+                <li><a href="#download">Download</a></li>
+                <li><a href="#docs">Documentação</a></li>
+            </ul>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1 class="hero-title">NGOLA</h1>
+            <p class="hero-subtitle">Linguagem de programação <span class="highlight">funcional</span> criada do zero em <span class="highlight">C++</span></p>
+            
+            <div class="hero-badges">
+                <span class="badge"><i class="fas fa-check-circle"></i> Lexer 100%</span>
+                <span class="badge"><i class="fas fa-check-circle"></i> Parser 100%</span>
+                <span class="badge"><i class="fas fa-check-circle"></i> AST 100%</span>
+                <span class="badge"><i class="fas fa-check-circle"></i> Interpretador</span>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#download" class="btn btn-primary"><i class="fas fa-download"></i> Download Grátis</a>
+                <a href="#sintaxe" class="btn btn-outline"><i class="fas fa-book"></i> Documentação</a>
+            </div>
+
+            <!-- CODE WINDOW -->
+            <div class="code-window">
+                <div class="window-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="filename">exemplo.ngola</span>
+                </div>
+                <pre><code><span class="comment">// Meu primeiro programa</span>
+<span class="keyword">mostra</span> <span class="string">"Olá, NGOLA!"</span>
+
+x = <span class="number">10</span>
+y = <span class="number">20</span>
+<span class="keyword">mostra</span> <span class="string">"Soma: "</span> + (x + y)</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-info-circle"></i> Sobre a Linguagem</h2>
+            
+            <div class="sobre-grid">
+                <div class="sobre-texto">
+                    <p class="lead"><strong>NGOLA</strong> é uma linguagem de programação funcional desenvolvida inteiramente em C++.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>Pipeline Completo</h3>
+                                <p>Lexer, Parser, AST e Interpretador – 100% funcionais.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>Sistema de Tipos</h3>
+                                <p>Números, strings e booleanos com operações entre tipos.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>IDE Profissional</h3>
+                                <p>Editor com syntax highlighting e 5 temas exclusivos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sobre-stats">
+                    <div class="stat">
+                        <span class="stat-number">158</span>
+                        <span class="stat-label">MB</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Temas</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Exemplos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Plataformas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SINTAXE -->
+    <section id="sintaxe" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-code"></i> Sintaxe Simples</h2>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <i class="fas fa-hashtag"></i>
+                    <h3>Comentários</h3>
+                    <pre><code>// Linha
+/* Bloco */</code></pre>
+                </div>
+                <div class="card">
+                    <i class="fas fa-cube"></i>
+                    <h3>Variáveis</h3>
+                    <pre><code>x = 10
+nome = "João"
+ok = verdadeiro</code></pre>
+                </div>
+                <div class="card">
+                    <i class="fas fa-print"></i>
+                    <h3>Saída</h3>
+                    <pre><code>mostra "Olá"
+mostra x + y</code></pre>
+                </div>
+                <div class="card">
+                    <i class="fas fa-calculator"></i>
+                    <h3>Aritméticos</h3>
+                    <pre><code>+  -  *  /  %</code></pre>
+                </div>
+                <div class="card">
+                    <i class="fas fa-balance-scale"></i>
+                    <h3>Comparação</h3>
+                    <pre><code>>  <  ==  !=  >=  <=</code></pre>
+                </div>
+                <div class="card">
+                    <i class="fas fa-toggle-on"></i>
+                    <h3>Booleanos</h3>
+                    <pre><code>verdadeiro  falso</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section id="download" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-cloud-download-alt"></i> Download</h2>
+            
+            <div class="download-grid">
+                <!-- Windows -->
+                <div class="download-card">
+                    <div class="platform-header windows">
+                        <i class="fab fa-windows"></i>
+                        <h3>Windows</h3>
+                    </div>
+                    <p>Versão completa com interface gráfica</p>
+                    <ul class="download-list">
+                        <li><i class="fas fa-check-circle"></i> Editor profissional</li>
+                        <li><i class="fas fa-check-circle"></i> 5 temas exclusivos</li>
+                        <li><i class="fas fa-check-circle"></i> Execução integrada</li>
+                        <li><i class="fas fa-check-circle"></i> Portátil (não instala)</li>
+                    </ul>
+                    <div class="download-info">
+                        <span class="version">v2.0</span>
+                        <span class="size">158 MB</span>
+                    </div>
+                    <a href="download/NGOLA_Windows.zip" class="btn-download" download>
+                        <i class="fas fa-download"></i> Baixar para Windows
+                    </a>
+                </div>
+
+                <!-- Android (EM BREVE) -->
+                <div class="download-card disabled">
+                    <div class="platform-header android">
+                        <i class="fab fa-android"></i>
+                        <h3>Android</h3>
+                    </div>
+                    <p>Versão para celular (em desenvolvimento)</p>
+                    <ul class="download-list">
+                        <li><i class="fas fa-clock"></i> Editor touch-friendly</li>
+                        <li><i class="fas fa-clock"></i> Execução local</li>
+                        <li><i class="fas fa-clock"></i> Salvar projetos</li>
+                    </ul>
+                    <div class="download-info">
+                        <span class="version">Em breve</span>
+                        <span class="size">-</span>
+                    </div>
+                    <button class="btn-download disabled" disabled>
+                        <i class="fas fa-hourglass-half"></i> Em desenvolvimento
+                    </button>
+                </div>
+
+                <!-- iPhone (EM BREVE) -->
+                <div class="download-card disabled">
+                    <div class="platform-header ios">
+                        <i class="fab fa-apple"></i>
+                        <h3>iPhone</h3>
+                    </div>
+                    <p>Versão para iOS (em desenvolvimento)</p>
+                    <ul class="download-list">
+                        <li><i class="fas fa-clock"></i> Interface nativa</li>
+                        <li><i class="fas fa-clock"></i> Modo escuro</li>
+                        <li><i class="fas fa-clock"></i> Compartilhamento</li>
+                    </ul>
+                    <div class="download-info">
+                        <span class="version">Em breve</span>
+                        <span class="size">-</span>
+                    </div>
+                    <button class="btn-download disabled" disabled>
+                        <i class="fas fa-hourglass-half"></i> Em desenvolvimento
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOCUMENTAÇÃO -->
+    <section id="docs" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-book"></i> Documentação Rápida</h2>
+            
+            <div class="docs-grid">
+                <div class="doc-card">
+                    <h3>📥 Instalação</h3>
+                    <p>Baixe o arquivo ZIP, extraia e execute <code>ngola.exe</code>. Não precisa instalar.</p>
+                </div>
+                <div class="doc-card">
+                    <h3>📝 Primeiro Programa</h3>
+                    <pre><code>x = 10
+y = 20
+mostra x + y</code></pre>
+                </div>
+                <div class="doc-card">
+                    <h3>🎨 Temas</h3>
+                    <p>Vá em Config e escolha entre 5 temas: Clássico, Neon, Grafite, Areia, Floresta.</p>
+                </div>
+                <div class="doc-card">
+                    <h3>⚙️ Atalhos</h3>
+                    <p>F5: Executar • Ctrl+N: Novo • Ctrl+O: Abrir • Ctrl+S: Salvar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 NGOLA – Linguagem de Programação Funcional</p>
+            <p>Feito com <i class="fas fa-heart"></i> em C++ e C#</p>
+            <p class="small">Windows • Android (em breve) • iPhone (em breve)</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

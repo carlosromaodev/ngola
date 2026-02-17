@@ -1,0 +1,32 @@
+﻿===========================================
+📱 NGOLA PARA ANDROID
+===========================================
+
+📦 Arquivo: NGOLA_Android.apk
+📏 Tamanho: 14.27 MB
+📅 Versão: 1.0.0
+
+✅ REQUISITOS:
+   • Android 8.0 ou superior
+   • 100 MB de espaço livre
+
+📲 COMO INSTALAR:
+   1. Baixe o arquivo NGOLA_Android.apk
+   2. No celular, abra o arquivo
+   3. Permita "Instalar de fontes desconhecidas" (se necessário)
+   4. Clique em INSTALAR
+   5. Pronto! O ícone do NGOLA aparecerá na tela inicial
+
+📝 PRIMEIRO TESTE:
+   Abra o app e digite:
+   x = 10
+   y = 20
+   mostra x + y
+   Clique em EXECUTAR
+
+⚠️ NOTA:
+   • Versão inicial para Android
+   • Mesma sintaxe da versão Windows
+   • Interface adaptada para touch
+
+🚀 APROVEITE!
